@@ -1,0 +1,1263 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ankit Medical Store | Trusted Pharmacy in Bisauli, Budaun (UP)</title>
+  <meta name="description" content="Ankit Medical Store in Bisauli, Budaun - 100% genuine medicines, prescription upload, healthcare products, and fast local home delivery." />
+  
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Tailwind Custom Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            medical: {
+              50: '#f0fdfa',
+              100: '#ccfbf1',
+              500: '#14b8a6',
+              600: '#0d9488',
+              700: '#0f766e',
+              900: '#134e4a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Custom scrollbar for smooth aesthetic */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    /* Hide scrollbar for horizontal category pills on mobile */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-white text-slate-900 font-sans antialiased selection:bg-teal-100 selection:text-teal-900">
+
+  <!-- ===================================================================== -->
+  <!-- TOP COMPLIANCE & TRUST BAR                                            -->
+  <!-- ===================================================================== -->
+  <div class="bg-slate-900 text-slate-100 text-xs py-2 px-4 border-b border-slate-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1.5 text-center sm:text-left">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-4 gap-y-1">
+        <span class="inline-flex items-center gap-1.5 font-medium text-amber-300">
+          <!-- Star Rating Icon -->
+          <svg class="w-3.5 h-3.5 shrink-0 fill-current" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <span id="top-rating-badge">5.0 ★ Rated Pharmacy • Fatehpur, Bisauli</span>
+        </span>
+        <span class="hidden md:inline text-slate-500">|</span>
+        <span class="text-slate-300">100% Genuine Medicines & Discreet Wellness Care</span>
+      </div>
+      <div class="flex items-center gap-3 text-slate-300">
+        <span class="inline-flex items-center gap-1">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span id="top-timing-text">Open Daily: 8:30 AM – 7:00 PM</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- STICKY HEADER & NAVIGATION                                            -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+      
+      <!-- Brand / Store Identity -->
+      <a href="#" class="flex items-center gap-3 group min-w-0">
+        <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-teal-600 text-white flex items-center justify-center shadow-md shadow-teal-600/20 group-hover:bg-teal-700 transition shrink-0">
+          <!-- Medical Cross Icon -->
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+          </svg>
+        </div>
+        <div class="truncate">
+          <h1 id="header-store-name" class="text-lg sm:text-xl font-extrabold tracking-tight text-slate-900 truncate">
+            Ankit Medical Store
+          </h1>
+          <p id="header-store-tagline" class="text-[11px] sm:text-xs font-medium text-slate-500 truncate">
+            Fatehpur, Bisauli, Kalyanpur (UP)
+          </p>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-600">
+        <a href="#medicines-section" class="hover:text-teal-600 transition">Medicines & Wellness</a>
+        <a href="#prescription-section" class="hover:text-teal-600 transition">Upload Prescription</a>
+        <a href="#why-us-section" class="hover:text-teal-600 transition">Why Trust Us</a>
+        <a href="#store-info-section" class="hover:text-teal-600 transition">Location & Hours</a>
+      </nav>
+
+      <!-- Quick Call, WhatsApp & Order List Buttons -->
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <a id="header-call-btn" href="tel:+917599515300" class="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl border border-slate-200 text-slate-700 hover:border-teal-600 hover:text-teal-700 text-sm font-semibold transition">
+          <svg class="w-4 h-4 text-teal-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+          <span>Call Store</span>
+        </a>
+
+        <button onclick="openQuickWhatsApp()" class="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-semibold shadow-sm transition">
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+          <span class="hidden xs:inline">WhatsApp</span>
+        </button>
+
+        <!-- Order List / Cart Button -->
+        <button onclick="toggleCart(true)" aria-label="Open Order List" class="relative inline-flex items-center justify-center p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 00-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 00-16.536-1.84M7.5 14.25L5.106 5.272M6 20.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm12.75 0a.75.75 0 11-1.5 0 .75.75 0 011.5 0z"/></svg>
+          <span id="header-cart-badge" class="absolute -top-1.5 -right-1.5 min-w-[20px] h-5 px-1 rounded-full bg-teal-600 text-white text-[11px] font-bold flex items-center justify-center shadow">
+            0
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- HERO SECTION                                                          -->
+  <!-- ===================================================================== -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-teal-50/80 via-white to-white pt-8 pb-12 sm:pt-12 sm:pb-16 border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        
+        <!-- Hero Left Content -->
+        <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-teal-100/80 text-teal-800 text-xs sm:text-sm font-semibold border border-teal-200">
+            <svg class="w-4 h-4 text-teal-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+            <span>Fatehpur, Bisauli, Kalyanpur • 5.0 ★ Rated Pharmacy</span>
+          </div>
+
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
+            Aapki Sehat, Hamari Zimmedari — <span class="text-teal-600">Genuine Medicines</span> & Wellness Care
+          </h2>
+
+          <p class="text-base sm:text-lg text-slate-600 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+            Order authentic prescription medicines, daily healthcare essentials, baby care, and personal wellness items directly from <strong>Ankit Medical Store (Fatehpur, Bisauli)</strong>. Select your items or upload a prescription to confirm price & availability on WhatsApp.
+          </p>
+
+          <!-- Primary CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3.5 pt-1">
+            <a href="#prescription-section" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-bold text-base shadow-lg shadow-teal-600/20 transition">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5m-13.5-9L12 3m0 0l4.5 4.5M12 3v13.5"/></svg>
+              <span>Upload Prescription</span>
+            </a>
+
+            <a href="#medicines-section" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white hover:bg-slate-50 text-slate-800 font-bold text-base border-2 border-slate-200 hover:border-teal-600 transition">
+              <svg class="w-5 h-5 text-teal-600" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/></svg>
+              <span>Browse Medicines</span>
+            </a>
+          </div>
+
+          <!-- Store Timing & Discreet Care Pill -->
+          <div class="pt-2 flex flex-wrap items-center justify-center lg:justify-start gap-4 text-xs sm:text-sm text-slate-600">
+            <div class="flex items-center gap-2 bg-slate-50 px-3.5 py-2 rounded-xl border border-slate-200/80">
+              <svg class="w-4 h-4 text-emerald-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+              <span><strong>Open Daily (Mon–Sun):</strong> 8:30 AM – 7:00 PM</span>
+            </div>
+            <div class="flex items-center gap-2 bg-sky-50 px-3.5 py-2 rounded-xl border border-sky-200/80 text-sky-900">
+              <svg class="w-4 h-4 text-sky-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+              <span>100% Discreet Packing Available</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Right Card: Owner / Proprietor Portrait & Trust Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-3xl border border-slate-200 shadow-xl shadow-teal-900/10 overflow-hidden">
+            
+            <!-- Owner / Founder Framed Photo -->
+            <div class="relative bg-gradient-to-tr from-teal-900 via-slate-900 to-sky-900">
+              <img 
+                src="1000700581.jpg" 
+                onerror="this.onerror=null; this.src='https://placehold.co/600x520/0f766e/ffffff?text=Ankit+Medical+Store';"
+                alt="Ankit - Proprietor, Ankit Medical Store Fatehpur Bisauli" 
+                class="w-full h-72 sm:h-80 object-cover object-top"
+              />
+              <!-- Bottom Gradient Overlay with Name & Badge -->
+              <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-slate-950/95 via-slate-950/60 to-transparent pt-14 pb-4 px-5 flex items-end justify-between gap-3">
+                <div>
+                  <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-teal-500/25 border border-teal-400/40 text-teal-200 text-[11px] font-bold uppercase tracking-wider mb-1">
+                    <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+                    Proprietor • Ankit Medical Store
+                  </span>
+                  <h3 class="text-lg sm:text-xl font-extrabold text-white leading-tight">
+                    Ankit • Proprietor, Ankit Medical Store
+                  </h3>
+                  <p class="text-xs text-slate-300 mt-0.5">Fatehpur, Bisauli, Kalyanpur (U.P. 243720)</p>
+                </div>
+                <div class="w-10 h-10 rounded-xl bg-teal-500 text-slate-950 flex items-center justify-center shrink-0 shadow-lg" title="5.0 Star Rated Local Pharmacy">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <!-- Compact Trust Points & Direct Call CTA -->
+            <div class="p-5 sm:p-6 space-y-4">
+              <div class="grid grid-cols-3 gap-2 text-center bg-slate-50 p-3 rounded-2xl border border-slate-200/80">
+                <div>
+                  <span class="block text-xs sm:text-sm font-extrabold text-amber-600">5.0 ★</span>
+                  <span class="block text-[11px] text-slate-600 font-medium">Google Rated</span>
+                </div>
+                <div class="border-x border-slate-200">
+                  <span class="block text-xs sm:text-sm font-extrabold text-teal-700">Discreet</span>
+                  <span class="block text-[11px] text-slate-600 font-medium">Safe Packing</span>
+                </div>
+                <div>
+                  <span class="block text-xs sm:text-sm font-extrabold text-emerald-700">COD</span>
+                  <span class="block text-[11px] text-slate-600 font-medium">Pay on Delivery</span>
+                </div>
+              </div>
+
+              <a id="hero-mobile-call" href="tel:+917599515300" class="w-full flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold shadow-sm transition">
+                <svg class="w-4 h-4 text-teal-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+                <span id="hero-phone-display">Call / WhatsApp: 075995 15300</span>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- MEDICINE SEARCH & CATALOG SECTION                                     -->
+  <!-- ===================================================================== -->
+  <section id="medicines-section" class="py-12 sm:py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Section Header + Search Bar -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-teal-600">Healthcare, OTC & Personal Wellness</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Browse Medicines & Wellness Products</h2>
+          <p class="text-sm text-slate-500 mt-1">Items select karke apni order list banayein aur WhatsApp par rate & availability confirm karein.</p>
+        </div>
+
+        <!-- Live Search Input -->
+        <div class="w-full md:w-96 relative">
+          <div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none">
+            <svg class="w-5 h-5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/></svg>
+          </div>
+          <input 
+            type="text" 
+            id="medicine-search-input" 
+            oninput="filterMedicines()"
+            placeholder="Search fever, cough syrup, condom, ORS, BP monitor..." 
+            class="w-full pl-11 pr-10 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:bg-white focus:border-teal-600 focus:ring-2 focus:ring-teal-600/20 transition"
+          />
+          <button id="clear-search-btn" onclick="clearSearch()" class="hidden absolute inset-y-0 right-0 pr-3 flex items-center text-slate-400 hover:text-slate-600" title="Clear search">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div id="category-pills-container" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-4 mb-6">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- Product Grid -->
+      <div id="medicines-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- Empty Search State -->
+      <div id="no-results-box" class="hidden text-center py-12 px-4 bg-slate-50 rounded-2xl border border-slate-200 mt-4">
+        <div class="w-12 h-12 rounded-full bg-teal-100 text-teal-600 flex items-center justify-center mx-auto mb-3">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m5.231 13.481L15 17.25m-4.5-15H5.625c-.621 0-1.125.504-1.125 1.125v16.5c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9zm3.75 11.625a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z"/></svg>
+        </div>
+        <h3 class="text-base font-bold text-slate-900">Dawai ya product list mein nahi mila?</h3>
+        <p class="text-sm text-slate-600 max-w-md mx-auto mt-1">
+          Hamare store par sabhi prescribed aur general medicines uplabdh hain. Neeche prescription upload karein ya WhatsApp par naam bhejein.
+        </p>
+        <a href="#prescription-section" class="inline-flex items-center gap-2 mt-4 px-5 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-sm font-semibold transition">
+          Upload Prescription / Ask on WhatsApp
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- PRESCRIPTION UPLOAD & QUICK ORDER SECTION                             -->
+  <!-- ===================================================================== -->
+  <section id="prescription-section" class="py-12 sm:py-16 bg-slate-50 border-y border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        
+        <!-- Left Instructions & Compliance Info -->
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-teal-100 text-teal-800 text-xs font-bold uppercase tracking-wider">
+              2-Minute Easy Order
+            </span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-3">
+              Order with Doctor's Prescription
+            </h2>
+            <p class="text-sm sm:text-base text-slate-600 mt-2 leading-relaxed">
+              Doctor ke parche ki photo upload karein ya dawaiyon ki list likhein. Hamare store se availability aur final bill WhatsApp par confirm kiya jayega.
+            </p>
+          </div>
+
+          <!-- Steps -->
+          <div class="bg-white rounded-2xl p-5 border border-slate-200 space-y-4">
+            <h3 class="text-sm font-bold text-slate-900 uppercase tracking-wider">Kaise Kaam Karta Hai?</h3>
+            <ul class="space-y-3 text-sm text-slate-600">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-teal-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">1</span>
+                <span>Apna naam, mobile number aur Fatehpur / Bisauli ka address bharein.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-teal-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">2</span>
+                <span>Prescription ki saaf photo select karein (preview turant dikhega).</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-teal-600 text-white text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">3</span>
+                <span><strong>Send Order via WhatsApp</strong> dabayein — WhatsApp khulne par attached photo bhi send kar dein.</span>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Regulatory Compliance Disclaimer -->
+          <div class="bg-amber-50 border border-amber-200 rounded-2xl p-4 flex items-start gap-3">
+            <svg class="w-5 h-5 text-amber-600 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z"/></svg>
+            <p class="text-xs text-amber-900 leading-relaxed">
+              <strong>Pharmacy Compliance Note:</strong> Schedule H, H1, and X prescription medicines are dispensed strictly against a valid registered medical practitioner's prescription upon verification at delivery or store pickup.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Interactive Prescription Upload Form -->
+        <div class="lg:col-span-7">
+          <form id="prescription-form" onsubmit="handlePrescriptionSubmit(event)" class="bg-white rounded-2xl border border-slate-200 shadow-lg shadow-slate-200/40 p-6 sm:p-8 space-y-5">
+            <div class="grid sm:grid-cols-2 gap-4">
+              <div>
+                <label for="rx-name" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Patient / Customer Name *</label>
+                <input type="text" id="rx-name" required placeholder="e.g., Rahul Sharma" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:bg-white focus:border-teal-600 focus:ring-2 focus:ring-teal-600/20 outline-none transition" />
+              </div>
+              <div>
+                <label for="rx-phone" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Mobile / WhatsApp Number *</label>
+                <input type="tel" id="rx-phone" required placeholder="e.g., 7599515300" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:bg-white focus:border-teal-600 focus:ring-2 focus:ring-teal-600/20 outline-none transition" />
+              </div>
+            </div>
+
+            <!-- Fulfillment Mode -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Order Type *</label>
+              <div class="grid grid-cols-2 gap-3">
+                <label class="cursor-pointer">
+                  <input type="radio" name="rx-mode" value="Home Delivery (Fatehpur / Bisauli)" checked class="peer sr-only" onchange="toggleRxAddress(true)">
+                  <div class="p-3 rounded-xl border-2 border-slate-200 peer-checked:border-teal-600 peer-checked:bg-teal-50/50 text-center transition">
+                    <span class="block text-sm font-bold text-slate-900">Home Delivery</span>
+                    <span class="block text-[11px] text-slate-500">Fatehpur & Bisauli Area</span>
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="rx-mode" value="Store Pickup" class="peer sr-only" onchange="toggleRxAddress(false)">
+                  <div class="p-3 rounded-xl border-2 border-slate-200 peer-checked:border-teal-600 peer-checked:bg-teal-50/50 text-center transition">
+                    <span class="block text-sm font-bold text-slate-900">Store Pickup</span>
+                    <span class="block text-[11px] text-slate-500">Collect from Counter</span>
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Address Field -->
+            <div id="rx-address-wrapper">
+              <label for="rx-address" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Delivery Address / Village / Landmark *</label>
+              <input type="text" id="rx-address" required placeholder="e.g., Fatehpur / Kalyanpur / Bisauli Landmark" class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:bg-white focus:border-teal-600 focus:ring-2 focus:ring-teal-600/20 outline-none transition" />
+            </div>
+
+            <!-- Prescription File Upload + Live Image Preview -->
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Upload Prescription Photo (Optional if typing medicine names)</label>
+              <div class="relative border-2 border-dashed border-slate-300 hover:border-teal-500 rounded-2xl p-5 text-center bg-slate-50/70 transition">
+                <input type="file" id="rx-file-input" accept="image/*" onchange="previewPrescriptionImage(event)" class="absolute inset-0 w-full h-full opacity-0 cursor-pointer" />
+                <div id="rx-upload-placeholder" class="space-y-1.5">
+                  <div class="w-10 h-10 rounded-full bg-teal-100 text-teal-600 flex items-center justify-center mx-auto">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6.827 6.175A2.31 2.31 0 015.186 7.23c-.38.054-.757.112-1.134.175C2.999 7.58 2.25 8.507 2.25 9.574V18a2.25 2.25 0 002.25 2.25h15A2.25 2.25 0 0021.75 18V9.574c0-1.067-.75-1.994-1.802-2.169a47.865 47.865 0 00-1.134-.175 2.31 2.31 0 01-1.64-1.055l-.822-1.316a2.192 2.192 0 00-1.736-1.039 48.774 48.774 0 00-5.232 0 2.192 2.192 0 00-1.736 1.039l-.821 1.316z"/><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 12.75a4.5 4.5 0 11-9 0 4.5 4.5 0 019 0z"/></svg>
+                  </div>
+                  <p class="text-sm font-semibold text-slate-800">Tap to Take Photo or Choose Prescription Image</p>
+                  <p class="text-xs text-slate-500">Supports JPG, PNG, WEBP (Clear doctor handwriting)</p>
+                </div>
+
+                <!-- Image Preview Container -->
+                <div id="rx-preview-container" class="hidden relative z-10">
+                  <img id="rx-preview-img" src="" alt="Prescription Preview" class="max-h-48 mx-auto rounded-xl border border-slate-200 shadow-sm object-contain" />
+                  <div class="mt-3 flex items-center justify-center gap-3">
+                    <span id="rx-file-name" class="text-xs font-medium text-teal-700 truncate max-w-[200px]"></span>
+                    <button type="button" onclick="removePrescriptionImage()" class="text-xs font-bold text-rose-600 hover:text-rose-700 underline">
+                      Remove Photo
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Additional Notes / Medicine Names -->
+            <div>
+              <label for="rx-notes" class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Medicine Names or Notes (Optional)</label>
+              <textarea id="rx-notes" rows="2" placeholder="e.g., 1 strip Paracetamol, 1 bottle Cough Syrup, or full prescription medicines..." class="w-full px-4 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:bg-white focus:border-teal-600 focus:ring-2 focus:ring-teal-600/20 outline-none transition"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-base shadow-lg shadow-emerald-600/20 flex items-center justify-center gap-2.5 transition">
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              <span>Send Order via WhatsApp</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- TRUST & ASSURANCE PILLARS                                             -->
+  <!-- ===================================================================== -->
+  <section id="why-us-section" class="py-12 bg-white border-b border-slate-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70">
+          <div class="w-10 h-10 rounded-xl bg-teal-100 text-teal-700 flex items-center justify-center mb-3">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+          </div>
+          <h3 class="font-bold text-slate-900 text-base">100% Genuine Stock</h3>
+          <p class="text-xs text-slate-600 mt-1 leading-relaxed">Har dawai proper batch number aur long expiry date ke saath check karke di jaati hai.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70">
+          <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-3">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12"/></svg>
+          </div>
+          <h3 class="font-bold text-slate-900 text-base">Local Area Delivery</h3>
+          <p class="text-xs text-slate-600 mt-1 leading-relaxed">Fatehpur, Bisauli aur Kalyanpur mein doorstep delivery, Cash on Delivery suvidha ke saath.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70">
+          <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center mb-3">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/></svg>
+          </div>
+          <h3 class="font-bold text-slate-900 text-base">100% Discreet Packing</h3>
+          <p class="text-xs text-slate-600 mt-1 leading-relaxed">Personal care aur wellness items bilkul safe aur private packing mein deliver kiye jaate hain.</p>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-slate-50 border border-slate-200/70">
+          <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-3">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z"/></svg>
+          </div>
+          <h3 class="font-bold text-slate-900 text-base">5.0 ★ Trusted Store</h3>
+          <p class="text-xs text-slate-600 mt-1 leading-relaxed">Google par 5.0-star rating ke saath local parivaron ka bharosemand medical store.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- STORE LOCATION, HOURS & EMERGENCY CONTACT                             -->
+  <!-- ===================================================================== -->
+  <section id="store-info-section" class="py-12 sm:py-16 bg-slate-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid lg:grid-cols-12 gap-8 items-center">
+        
+        <!-- Address & Contact Info -->
+        <div class="lg:col-span-6 space-y-5">
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="inline-block px-3 py-1 rounded-full bg-teal-500/20 text-teal-300 text-xs font-bold uppercase tracking-wider border border-teal-500/30">
+              Visit Our Store
+            </span>
+            <span class="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-amber-500/20 text-amber-300 text-xs font-bold border border-amber-500/30">
+              5.0 ★ Google Rated
+            </span>
+          </div>
+          <h2 id="footer-store-title" class="text-2xl sm:text-3xl font-extrabold">Ankit Medical Store</h2>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+            Aap hamare store par seedha aakar bhi apni dawaiyan aur health products le sakte hain.
+          </p>
+
+          <div class="space-y-3.5 pt-2 text-sm">
+            <div class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-teal-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+              <div>
+                <p class="font-semibold text-white">Store Address:</p>
+                <p id="store-address-text" class="text-slate-300">Fatehpur, Bisauli, Kalyanpur, Uttar Pradesh 243720</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <svg class="w-5 h-5 text-teal-400 shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+              <div>
+                <p class="font-semibold text-white">Phone & WhatsApp:</p>
+                <p id="store-phone-text" class="text-slate-300">075995 15300 (+91 75995 15300)</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-3 flex flex-wrap gap-3">
+            <a id="footer-call-btn" href="tel:+917599515300" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white text-sm font-semibold transition">
+              <svg class="w-4 h-4 text-teal-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+              <span>Call Now</span>
+            </a>
+
+            <button onclick="openQuickWhatsApp()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-sm font-semibold transition">
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              <span>WhatsApp</span>
+            </button>
+
+            <a id="maps-direction-btn" href="https://www.google.com/maps/search/?api=1&query=Ankit+Medical+Store+Fatehpur+Bisauli+Kalyanpur+Uttar+Pradesh+243720" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-teal-600 hover:bg-teal-500 text-white text-sm font-semibold transition">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 6.75V15m6-6v8.25m.503 3.498l4.875-2.437c.381-.19.622-.58.622-1.006V4.82c0-.836-.88-1.38-1.628-1.006l-3.869 1.934c-.317.159-.69.159-1.006 0L9.503 3.252a1.125 1.125 0 00-1.006 0L3.622 5.689C3.24 5.88 3 6.27 3 6.695V19.18c0 .836.88 1.38 1.628 1.006l3.869-1.934c.317-.159.69-.159 1.006 0l4.994 2.497c.317.158.69.158 1.006 0z"/></svg>
+              <span>Get Directions</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Opening Hours Table Card -->
+        <div class="lg:col-span-6">
+          <div class="bg-slate-800/80 border border-slate-700 rounded-2xl p-6 sm:p-7 space-y-4">
+            <div class="flex items-center justify-between border-b border-slate-700 pb-3">
+              <h3 class="text-lg font-bold text-white">Store Opening Hours</h3>
+              <span class="px-2.5 py-1 rounded-full bg-emerald-500/20 text-emerald-300 text-xs font-semibold">Open 7 Days</span>
+            </div>
+
+            <div class="divide-y divide-slate-700/70 text-sm">
+              <div class="py-2 flex justify-between">
+      <!-- Bottom Copyright & Developer Credit -->
+      <div class="mt-12 pt-6 border-t border-slate-800 space-y-4">
+        <div class="flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400 text-center sm:text-left">
+          <p>© <span id="current-year"></span> <strong class="text-slate-200">Ankit Medical Store</strong>, Fatehpur, Bisauli, Kalyanpur (UP 243720). All Rights Reserved.</p>
+          <p>Disclaimer: Self-medication can be harmful. Always consult a qualified doctor before taking prescription medicines.</p>
+        </div>
+
+        <!-- Developer Credit Bar -->
+        <div class="pt-3 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-400">
+          <p class="font-medium text-slate-300">
+            Developed by <span class="font-bold text-teal-400">Sevaram</span>
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-3">
+            <span>Developer Contact:</span>
+            <a href="tel:+916398846458" class="inline-flex items-center gap-1 font-semibold text-slate-200 hover:text-teal-400 transition">
+              <svg class="w-3.5 h-3.5 text-teal-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+              <span>+91 63988 46458</span>
+            </a>
+            <span class="text-slate-600">|</span>
+            <a href="https://wa.me/916398846458" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 font-semibold text-emerald-400 hover:text-emerald-300 transition">
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              <span>WhatsApp Developer</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- FLOATING MOBILE ORDER LIST BAR (VISIBLE WHEN LIST HAS ITEMS)          -->
+  <!-- ===================================================================== -->
+  <div id="floating-cart-bar" class="hidden fixed bottom-4 inset-x-4 sm:inset-x-auto sm:right-6 sm:w-96 z-40">
+    <button onclick="toggleCart(true)" class="w-full bg-slate-900 hover:bg-slate-800 text-white p-4 rounded-2xl shadow-2xl border border-slate-700 flex items-center justify-between transition">
+      <div class="flex items-center gap-3">
+        <span id="floating-cart-count" class="w-8 h-8 rounded-xl bg-teal-500 text-slate-950 font-extrabold text-sm flex items-center justify-center">0</span>
+        <div class="text-left">
+          <p class="text-xs text-slate-300 font-medium">Selected Items in Order List</p>
+          <p class="text-sm font-bold text-white">Confirm Price & Order on WhatsApp</p>
+        </div>
+      </div>
+      <span class="inline-flex items-center gap-1 text-sm font-bold text-teal-300 shrink-0">
+        View List
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/></svg>
+      </span>
+    </button>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SLIDE-OVER ORDER LIST & WHATSAPP INQUIRY DRAWER                       -->
+  <!-- ===================================================================== -->
+  <div id="cart-drawer-overlay" onclick="toggleCart(false)" class="hidden fixed inset-0 bg-slate-900/60 backdrop-blur-xs z-50 transition-opacity"></div>
+  
+  <aside id="cart-drawer" class="fixed top-0 right-0 h-full w-full max-w-md bg-white shadow-2xl z-50 transform translate-x-full transition-transform duration-300 flex flex-col">
+    <!-- Drawer Header -->
+    <div class="px-5 py-4 border-b border-slate-200 flex items-center justify-between bg-slate-50">
+      <div>
+        <h3 class="text-lg font-extrabold text-slate-900">Your Order / Inquiry List</h3>
+        <p class="text-xs text-slate-500">Send list on WhatsApp • Confirm price & delivery</p>
+      </div>
+      <button onclick="toggleCart(false)" aria-label="Close Order List" class="p-2 rounded-xl text-slate-500 hover:bg-slate-200 hover:text-slate-800 transition">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+      </button>
+    </div>
+
+    <!-- Drawer Scrollable Body -->
+    <div class="flex-1 overflow-y-auto p-5 space-y-6">
+      
+      <!-- Order List Items -->
+      <div id="cart-items-container" class="space-y-3">
+        <!-- Populated dynamically via JS -->
+      </div>
+
+      <!-- Empty List State -->
+      <div id="empty-cart-message" class="text-center py-12 space-y-3">
+        <div class="w-14 h-14 rounded-full bg-slate-100 text-slate-400 flex items-center justify-center mx-auto">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 00-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 00-16.536-1.84M7.5 14.25L5.106 5.272M6 20.25a.75.75 0 11-1.5 0 .75.75 0 011.5 0zm12.75 0a.75.75 0 11-1.5 0 .75.75 0 011.5 0z"/></svg>
+        </div>
+        <h4 class="text-base font-bold text-slate-800">Aapki list abhi khaali hai</h4>
+        <p class="text-xs text-slate-500 max-w-xs mx-auto">Medicines & Wellness list se items add karein ya seedha doctor ka prescription upload karein.</p>
+        <button onclick="toggleCart(false)" class="px-4 py-2 rounded-xl bg-teal-600 text-white text-xs font-bold hover:bg-teal-700 transition">
+          Browse Items
+        </button>
+      </div>
+
+      <!-- Checkout Details Form (Visible when items > 0) -->
+      <form id="cart-checkout-form" onsubmit="handleCartCheckout(event)" class="hidden space-y-4 pt-4 border-t border-slate-200">
+        <h4 class="text-xs font-bold uppercase tracking-wider text-slate-700">Delivery & Customer Details</h4>
+        
+        <div>
+          <input type="text" id="cart-cust-name" required placeholder="Your Full Name *" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:bg-white focus:border-teal-600 outline-none" />
+        </div>
+
+        <div>
+          <input type="tel" id="cart-cust-phone" required placeholder="Mobile Number *" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:bg-white focus:border-teal-600 outline-none" />
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <label class="cursor-pointer">
+            <input type="radio" name="cart-delivery-type" value="Home Delivery (Fatehpur / Bisauli)" checked class="peer sr-only" onchange="toggleCartAddress(true)">
+            <div class="p-2.5 rounded-xl border border-slate-200 peer-checked:border-teal-600 peer-checked:bg-teal-50 text-center text-xs font-bold text-slate-800">
+              Home Delivery
+            </div>
+          </label>
+          <label class="cursor-pointer">
+            <input type="radio" name="cart-delivery-type" value="Store Pickup" class="peer sr-only" onchange="toggleCartAddress(false)">
+            <div class="p-2.5 rounded-xl border border-slate-200 peer-checked:border-teal-600 peer-checked:bg-teal-50 text-center text-xs font-bold text-slate-800">
+              Store Pickup
+            </div>
+          </label>
+        </div>
+
+        <div id="cart-address-box">
+          <input type="text" id="cart-cust-address" required placeholder="Village / Mohalla / Landmark in Fatehpur, Bisauli *" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-sm focus:bg-white focus:border-teal-600 outline-none" />
+        </div>
+
+        <div class="bg-teal-50/70 border border-teal-200 rounded-xl p-3.5 space-y-1 text-xs text-slate-700">
+          <div class="flex justify-between">
+            <span>Total Selected Items:</span>
+            <span id="cart-total-qty-text" class="font-bold text-slate-900">0 Items</span>
+          </div>
+          <div class="flex justify-between">
+            <span>Packaging:</span>
+            <span class="font-semibold text-teal-700">100% Discreet & Safe</span>
+          </div>
+          <p class="text-[11px] text-slate-500 pt-1 border-t border-teal-200/70">
+            Bill / MRP & availability WhatsApp par confirm ki jayegi. Cash on Delivery / Pay at Store available.
+          </p>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 px-5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-lg shadow-emerald-600/20 flex items-center justify-center gap-2 transition">
+          <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+          <span>Send Order List on WhatsApp</span>
+        </button>
+      </form>
+
+    </div>
+  </aside>
+
+  <!-- ===================================================================== -->
+  <!-- CUSTOM TOAST NOTIFICATION (REPLACES ALERT)                            -->
+  <!-- ===================================================================== -->
+  <div id="toast-notification" class="fixed top-20 right-4 z-50 max-w-sm bg-slate-900 text-white px-4 py-3 rounded-xl shadow-xl border border-slate-700 flex items-center gap-3 transform translate-x-[120%] transition-transform duration-300">
+    <span class="w-2.5 h-2.5 rounded-full bg-teal-400 shrink-0"></span>
+    <p id="toast-message" class="text-xs sm:text-sm font-medium"></p>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT APPLICATION LOGIC                                          -->
+  <!-- ===================================================================== -->
+  <script>
+    /**
+     * =========================================================================
+     * STORE CONFIGURATION (Updated from Ankit Medical Store Google Listing)
+     * =========================================================================
+     */
+    const STORE_CONFIG = {
+      name: "Ankit Medical Store",
+      tagline: "Fatehpur, Bisauli, Kalyanpur (UP)",
+      phoneDisplay: "075995 15300 / +91 75995 15300",
+      phoneDial: "+917599515300",
+      whatsappNumber: "917599515300",
+      ratingText: "5.0 ★ Google Verified Pharmacy • Fatehpur, Bisauli",
+      address: "Fatehpur, Bisauli, Kalyanpur, Uttar Pradesh 243720",
+      timings: "Open Daily: 8:30 AM – 7:00 PM",
+      mapsQuery: "https://www.google.com/maps/search/?api=1&query=Ankit+Medical+Store+Fatehpur+Bisauli+Kalyanpur+Uttar+Pradesh+243720"
+    };
+
+    /**
+     * =========================================================================
+     * MEDICINE, WELLNESS & CONDOMS CATALOG (Prices Removed)
+     * =========================================================================
+     */
+    const MEDICINES_DATA = [
+      {
+        id: 1,
+        name: "Paracetamol 500mg Tablets",
+        category: "Fever & Pain",
+        type: "In Stock",
+        pack: "Strip of 15 Tablets",
+        useCase: "Fever, headache & mild body ache relief",
+        discreet: false
+      },
+      {
+        id: 2,
+        name: "WHO Formula ORS Powder Sachet",
+        category: "Fever & Pain",
+        type: "In Stock",
+        pack: "Pack of 1 Sachet (21.8g)",
+        useCase: "Instant hydration & electrolyte restoration",
+        discreet: false
+      },
+      {
+        id: 3,
+        name: "Pain Relief Topical Gel",
+        category: "Fever & Pain",
+        type: "In Stock",
+        pack: "Tube of 30g",
+        useCase: "Back pain, joint stiffness & muscle sprain",
+        discreet: false
+      },
+      {
+        id: 4,
+        name: "Herbal Honey & Tulsi Cough Syrup",
+        category: "Cough & Cold",
+        type: "In Stock",
+        pack: "Bottle of 100 ml",
+        useCase: "Soothing relief for dry & wet cough, sore throat",
+        discreet: false
+      },
+      {
+        id: 5,
+        name: "Steam Inhaler & Vaporizer Machine",
+        category: "Cough & Cold",
+        type: "In Stock",
+        pack: "Pack of 1 Unit",
+        useCase: "Nasal congestion, cold & sinus steam relief",
+        discreet: false
+      },
+      {
+        id: 6,
+        name: "Vitamin C + Zinc Chewable Tablets",
+        category: "Vitamins & Immunity",
+        type: "In Stock",
+        pack: "Strip of 15 Tablets",
+        useCase: "Daily immunity booster & antioxidant support",
+        discreet: false
+      },
+      {
+        id: 7,
+        name: "Daily Multivitamin & Omega Capsules",
+        category: "Vitamins & Immunity",
+        type: "In Stock",
+        pack: "Pack of 30 Capsules",
+        useCase: "Energy, stamina & nutritional wellness",
+        discreet: false
+      },
+      {
+        id: 8,
+        name: "Durex Extra Time / Air Condoms",
+        category: "Condoms & Wellness",
+        type: "In Stock",
+        pack: "Pack of 3s / 10s",
+        useCase: "Ultra-thin lubricated protection for natural feel",
+        discreet: true
+      },
+      {
+        id: 9,
+        name: "Manforce Dotted / Flavoured Condoms",
+        category: "Condoms & Wellness",
+        type: "In Stock",
+        pack: "Pack of 3s / 10s",
+        useCase: "Textured protection & safe intimate wellness",
+        discreet: true
+      },
+      {
+        id: 10,
+        name: "Skore Champion / Timeless Condoms",
+        category: "Condoms & Wellness",
+        type: "In Stock",
+        pack: "Pack of 3s / 10s",
+        useCase: "Clinically tested latex protection",
+        discreet: true
+      },
+      {
+        id: 11,
+        name: "Intimate Hygiene Wash & Wellness Care",
+        category: "Condoms & Wellness",
+        type: "In Stock",
+        pack: "Bottle of 100 ml",
+        useCase: "Gentle daily pH-balanced hygiene",
+        discreet: true
+      },
+      {
+        id: 12,
+        name: "Gentle Baby Moisturizing Lotion",
+        category: "Baby Care & First Aid",
+        type: "In Stock",
+        pack: "Bottle of 200 ml",
+        useCase: "Hypoallergenic soft skin care for infants",
+        discreet: false
+      },
+      {
+        id: 13,
+        name: "Baby Soft Pants Diapers (Medium)",
+        category: "Baby Care & First Aid",
+        type: "In Stock",
+        pack: "Pack of 24 Diapers",
+        useCase: "Up to 12-hour dryness & rash-free comfort",
+        discreet: false
+      },
+      {
+        id: 14,
+        name: "Digital Clinical Thermometer",
+        category: "Baby Care & First Aid",
+        type: "In Stock",
+        pack: "Pack of 1 Device",
+        useCase: "Fast, accurate fever temperature reading",
+        discreet: false
+      },
+      {
+        id: 15,
+        name: "Antiseptic Disinfectant Liquid",
+        category: "Baby Care & First Aid",
+        type: "In Stock",
+        pack: "Bottle of 250 ml",
+        useCase: "First aid wound cleaning & hygiene",
+        discreet: false
+      }
+    ];
+
+    const CATEGORIES = [
+      "All",
+      "Fever & Pain",
+      "Cough & Cold",
+      "Vitamins & Immunity",
+      "Condoms & Wellness",
+      "Baby Care & First Aid"
+    ];
+
+    // Application State
+    let selectedCategory = "All";
+    let searchQuery = "";
+    let cart = []; // Array of { id, name, pack, qty }
+    let uploadedPrescriptionFile = null;
+
+    /**
+     * Initialize Page Content from STORE_CONFIG & Render Initial Views
+     */
+    document.addEventListener("DOMContentLoaded", () => {
+      applyStoreConfig();
+      renderCategoryPills();
+      renderMedicines();
+      updateCartUI();
+      document.getElementById("current-year").textContent = new Date().getFullYear();
+    });
+
+    function applyStoreConfig() {
+      document.getElementById("top-rating-badge").textContent = STORE_CONFIG.ratingText;
+      document.getElementById("top-timing-text").textContent = STORE_CONFIG.timings;
+      document.getElementById("header-store-name").textContent = STORE_CONFIG.name;
+      document.getElementById("header-store-tagline").textContent = STORE_CONFIG.tagline;
+      document.getElementById("header-call-btn").href = `tel:${STORE_CONFIG.phoneDial}`;
+      document.getElementById("hero-mobile-call").href = `tel:${STORE_CONFIG.phoneDial}`;
+      document.getElementById("hero-phone-display").textContent = `Call / WhatsApp: 075995 15300`;
+      document.getElementById("footer-store-title").textContent = STORE_CONFIG.name;
+      document.getElementById("store-address-text").textContent = STORE_CONFIG.address;
+      document.getElementById("store-phone-text").textContent = STORE_CONFIG.phoneDisplay;
+      document.getElementById("footer-call-btn").href = `tel:${STORE_CONFIG.phoneDial}`;
+      document.getElementById("maps-direction-btn").href = STORE_CONFIG.mapsQuery;
+    }
+
+    /**
+     * Render Category Filter Pills
+     */
+    function renderCategoryPills() {
+      const container = document.getElementById("category-pills-container");
+      container.innerHTML = CATEGORIES.map(category => {
+        const isActive = category === selectedCategory;
+        const activeClasses = isActive
+          ? "bg-teal-600 text-white border-teal-600 shadow-sm"
+          : "bg-slate-50 text-slate-700 border-slate-200 hover:border-teal-500 hover:text-teal-700";
+        return `
+          <button 
+            onclick="selectCategory('${category}')" 
+            class="px-4 py-2 rounded-full border text-xs sm:text-sm font-semibold whitespace-nowrap transition ${activeClasses}">
+            ${category}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selectCategory(category) {
+      selectedCategory = category;
+      renderCategoryPills();
+      renderMedicines();
+    }
+
+    function filterMedicines() {
+      const input = document.getElementById("medicine-search-input");
+      const clearBtn = document.getElementById("clear-search-btn");
+      searchQuery = input.value.trim().toLowerCase();
+      
+      if (searchQuery.length > 0) {
+        clearBtn.classList.remove("hidden");
+      } else {
+        clearBtn.classList.add("hidden");
+      }
+      renderMedicines();
+    }
+
+    function clearSearch() {
+      const input = document.getElementById("medicine-search-input");
+      input.value = "";
+      searchQuery = "";
+      document.getElementById("clear-search-btn").classList.add("hidden");
+      renderMedicines();
+    }
+
+    /**
+     * Render Filtered Medicine & Wellness Cards (Without Prices)
+     */
+    function renderMedicines() {
+      const grid = document.getElementById("medicines-grid");
+      const noResults = document.getElementById("no-results-box");
+
+      const filtered = MEDICINES_DATA.filter(item => {
+        const matchesCategory = selectedCategory === "All" || item.category === selectedCategory;
+        const matchesQuery =
+          item.name.toLowerCase().includes(searchQuery) ||
+          item.category.toLowerCase().includes(searchQuery) ||
+          item.useCase.toLowerCase().includes(searchQuery);
+        return matchesCategory && matchesQuery;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        noResults.classList.remove("hidden");
+        return;
+      }
+
+      noResults.classList.add("hidden");
+      grid.innerHTML = filtered.map(item => {
+        const cartItem = cart.find(c => c.id === item.id);
+        const qtyInCart = cartItem ? cartItem.qty : 0;
+
+        return `
+          <div class="bg-slate-50/70 hover:bg-white rounded-2xl border border-slate-200/90 hover:border-teal-500/60 hover:shadow-md p-5 flex flex-col justify-between transition">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-0.5 rounded-md bg-teal-100/80 text-teal-800 text-[11px] font-bold">
+                  ${item.category}
+                </span>
+                <span class="px-2 py-0.5 rounded-md bg-emerald-100 text-emerald-800 text-[10px] font-bold uppercase">
+                  ${item.type}
+                </span>
+              </div>
+
+              <h3 class="text-base font-bold text-slate-900 leading-snug">${item.name}</h3>
+              <p class="text-xs text-slate-500 mt-1">${item.useCase}</p>
+
+              ${item.discreet ? `
+                <div class="mt-2.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-sky-50 border border-sky-200/80 text-sky-800 text-[11px] font-semibold">
+                  <svg class="w-3.5 h-3.5 text-sky-600 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z"/></svg>
+                  <span>100% Discreet Packing Available</span>
+                </div>
+              ` : ''}
+            </div>
+
+            <div class="pt-4 mt-4 border-t border-slate-200/70 flex items-center justify-between gap-2">
+              <div>
+                <span class="text-xs font-bold text-slate-800 block">${item.pack}</span>
+                <span class="text-[11px] font-medium text-teal-700 block">Ask Price on WhatsApp</span>
+              </div>
+
+              ${qtyInCart === 0 ? `
+                <button 
+                  onclick="addToCart(${item.id})" 
+                  class="px-4 py-2 rounded-xl bg-teal-600 hover:bg-teal-700 text-white text-xs font-bold shadow-xs transition shrink-0">
+                  + Add
+                </button>
+              ` : `
+                <div class="flex items-center gap-2 bg-teal-50 border border-teal-200 rounded-xl px-2 py-1 shrink-0">
+                  <button onclick="updateQuantity(${item.id}, -1)" class="w-6 h-6 rounded-lg bg-white text-teal-700 font-bold text-sm shadow-2xs hover:bg-teal-100 transition">-</button>
+                  <span class="text-xs font-extrabold text-slate-900 min-w-[16px] text-center">${qtyInCart}</span>
+                  <button onclick="updateQuantity(${item.id}, 1)" class="w-6 h-6 rounded-lg bg-teal-600 text-white font-bold text-sm hover:bg-teal-700 transition">+</button>
+                </div>
+              `}
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    /**
+     * Order List Management Functions
+     */
+    function addToCart(productId) {
+      const product = MEDICINES_DATA.find(p => p.id === productId);
+      if (!product) return;
+
+      const existing = cart.find(item => item.id === productId);
+      if (existing) {
+        existing.qty += 1;
+      } else {
+        cart.push({
+          id: product.id,
+          name: product.name,
+          pack: product.pack,
+          qty: 1
+        });
+      }
+
+      renderMedicines();
+      updateCartUI();
+      showToast(`Added "${product.name}" to order list`);
+    }
+
+    function updateQuantity(productId, delta) {
+      const index = cart.findIndex(item => item.id === productId);
+      if (index === -1) return;
+
+      cart[index].qty += delta;
+      if (cart[index].qty <= 0) {
+        cart.splice(index, 1);
+      }
+
+      renderMedicines();
+      updateCartUI();
+    }
+
+    function updateCartUI() {
+      const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+
+      // Update Header Badge & Floating Bar
+      document.getElementById("header-cart-badge").textContent = totalItems;
+      const floatingBar = document.getElementById("floating-cart-bar");
+      if (totalItems > 0) {
+        floatingBar.classList.remove("hidden");
+        document.getElementById("floating-cart-count").textContent = totalItems;
+      } else {
+        floatingBar.classList.add("hidden");
+      }
+
+      // Update Drawer Content
+      const itemsContainer = document.getElementById("cart-items-container");
+      const emptyMessage = document.getElementById("empty-cart-message");
+      const checkoutForm = document.getElementById("cart-checkout-form");
+
+      if (cart.length === 0) {
+        itemsContainer.innerHTML = "";
+        emptyMessage.classList.remove("hidden");
+        checkoutForm.classList.add("hidden");
+      } else {
+        emptyMessage.classList.add("hidden");
+        checkoutForm.classList.remove("hidden");
+
+        itemsContainer.innerHTML = cart.map(item => `
+          <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-slate-50 border border-slate-200">
+            <div class="min-w-0 flex-1">
+              <h5 class="text-sm font-bold text-slate-900 truncate">${item.name}</h5>
+              <p class="text-xs text-slate-500">${item.pack} • Qty: <strong class="text-slate-800">${item.qty}</strong></p>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button onclick="updateQuantity(${item.id}, -1)" class="w-7 h-7 rounded-lg bg-white border border-slate-200 text-slate-700 font-bold text-sm hover:bg-slate-100">-</button>
+              <span class="text-xs font-extrabold w-5 text-center">${item.qty}</span>
+              <button onclick="updateQuantity(${item.id}, 1)" class="w-7 h-7 rounded-lg bg-teal-600 text-white font-bold text-sm hover:bg-teal-700">+</button>
+            </div>
+          </div>
+        `).join("");
+
+        document.getElementById("cart-total-qty-text").textContent = `${totalItems} ${totalItems === 1 ? 'Item' : 'Items'}`;
+      }
+    }
+
+    function toggleCart(open) {
+      const overlay = document.getElementById("cart-drawer-overlay");
+      const drawer = document.getElementById("cart-drawer");
+
+      if (open) {
+        overlay.classList.remove("hidden");
+        drawer.classList.remove("translate-x-full");
+        document.body.style.overflow = "hidden";
+      } else {
+        overlay.classList.add("hidden");
+        drawer.classList.add("translate-x-full");
+        document.body.style.overflow = "";
+      }
+    }
+
+    function toggleCartAddress(show) {
+      const box = document.getElementById("cart-address-box");
+      const input = document.getElementById("cart-cust-address");
+      if (show) {
+        box.classList.remove("hidden");
+        input.required = true;
+      } else {
+        box.classList.add("hidden");
+        input.required = false;
+      }
+    }
+
+    /**
+     * Handle Order List WhatsApp Inquiry / Checkout (No Prices)
+     */
+    function handleCartCheckout(event) {
+      event.preventDefault();
+      if (cart.length === 0) return;
+
+      const name = document.getElementById("cart-cust-name").value.trim();
+      const phone = document.getElementById("cart-cust-phone").value.trim();
+      const deliveryType = document.querySelector('input[name="cart-delivery-type"]:checked').value;
+      const address = document.getElementById("cart-cust-address").value.trim();
+
+      const itemLines = cart.map((item, idx) => `${idx + 1}. ${item.name} (${item.pack}) — Qty: ${item.qty}`).join("\n");
+
+      let message = `*New Order / Price Inquiry - ${STORE_CONFIG.name}*\n\n`;
+      message += `*Customer:* ${name}\n`;
+      message += `*Phone:* ${phone}\n`;
+      message += `*Order Mode:* ${deliveryType}\n`;
+      if (deliveryType.includes("Delivery")) {
+        message += `*Address:* ${address}\n`;
+      }
+      message += `\n*Selected Items:*\n${itemLines}\n\n`;
+      message += `Please confirm availability, total bill & delivery time.`;
+
+      openWhatsAppWithMessage(message);
+    }
+
+    /**
+     * Prescription Photo Preview & WhatsApp Submission
+     */
+    function toggleRxAddress(show) {
+      const wrapper = document.getElementById("rx-address-wrapper");
+      const input = document.getElementById("rx-address");
+      if (show) {
+        wrapper.classList.remove("hidden");
+        input.required = true;
+      } else {
+        wrapper.classList.add("hidden");
+        input.required = false;
+      }
+    }
+
+    function previewPrescriptionImage(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+
+      uploadedPrescriptionFile = file;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        document.getElementById("rx-preview-img").src = e.target.result;
+        document.getElementById("rx-file-name").textContent = file.name;
+        document.getElementById("rx-upload-placeholder").classList.add("hidden");
+        document.getElementById("rx-preview-container").classList.remove("hidden");
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function removePrescriptionImage() {
+      uploadedPrescriptionFile = null;
+      document.getElementById("rx-file-input").value = "";
+      document.getElementById("rx-preview-img").src = "";
+      document.getElementById("rx-upload-placeholder").classList.remove("hidden");
+      document.getElementById("rx-preview-container").classList.add("hidden");
+    }
+
+    function handlePrescriptionSubmit(event) {
+      event.preventDefault();
+
+      const name = document.getElementById("rx-name").value.trim();
+      const phone = document.getElementById("rx-phone").value.trim();
+      const mode = document.querySelector('input[name="rx-mode"]:checked').value;
+      const address = document.getElementById("rx-address").value.trim();
+      const notes = document.getElementById("rx-notes").value.trim();
+
+      if (!uploadedPrescriptionFile && !notes) {
+        showToast("Please upload a prescription photo or enter medicine names.");
+        return;
+      }
+
+      let message = `*Prescription Order - ${STORE_CONFIG.name}*\n\n`;
+      message += `*Patient/Customer:* ${name}\n`;
+      message += `*Phone:* ${phone}\n`;
+      message += `*Order Mode:* ${mode}\n`;
+      if (mode.includes("Delivery")) {
+        message += `*Address:* ${address}\n`;
+      }
+      if (notes) {
+        message += `*Medicines / Notes:* ${notes}\n`;
+      }
+      if (uploadedPrescriptionFile) {
+        message += `\n_Note: I have selected my prescription photo (${uploadedPrescriptionFile.name}) and am attaching it here in WhatsApp._`;
+      }
+
+      openWhatsAppWithMessage(message);
+    }
+
+    /**
+     * WhatsApp Redirection Helpers
+     */
+    function openQuickWhatsApp() {
+      const msg = `Namaste ${STORE_CONFIG.name}, mujhe medicine availability aur order ke baare mein jaankari chahiye.`;
+      openWhatsAppWithMessage(msg);
+    }
+
+    function openWhatsAppWithMessage(text) {
+      const encoded = encodeURIComponent(text);
+      const url = `https://wa.me/${STORE_CONFIG.whatsappNumber}?text=${encoded}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+
+    /**
+     * Non-blocking Toast Message
+     */
+    let toastTimeout;
+    function showToast(msg) {
+      const toast = document.getElementById("toast-notification");
+      document.getElementById("toast-message").textContent = msg;
+      toast.classList.remove("translate-x-[120%]");
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        toast.classList.add("translate-x-[120%]");
+      }, 3000);
+    }
+  </script>
+</body>
+</html>
